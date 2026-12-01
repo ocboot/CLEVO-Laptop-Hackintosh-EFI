@@ -1,0 +1,35 @@
+{
+  "repo": "CLEVO-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "CLEVO Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for CLEVO Laptop (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "clevo"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/CLEVO/P770DM",
+      "slug": "clevo-p770dm-efi",
+      "title_en": "Clevo P770DM",
+      "folder": "Clevo-P770DM",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/CLEVO/U953",
+      "slug": "clevo-u953-efi",
+      "title_en": "Clevo U953",
+      "folder": "Clevo-U953",
+      "version": "1.0.8"
+    }
+  ]
+}
