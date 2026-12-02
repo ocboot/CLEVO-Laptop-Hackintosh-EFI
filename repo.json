@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "CLEVO Laptop",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for CLEVO Laptop (2 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for CLEVO Laptop Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
