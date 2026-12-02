@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **Clevo P770DM** — [EFI Download](https://github.com/ocboot/CLEVO-Laptop-Hackintosh-EFI/releases/download/latest/Clevo-P770DM-EFI.7z) · [Details](https://ocboot.com/clevo-p770dm-efi/)
-- **Clevo U953** — [EFI Download](https://github.com/ocboot/CLEVO-Laptop-Hackintosh-EFI/releases/download/latest/Clevo-U953-EFI.7z) · [Details](https://ocboot.com/clevo-u953-efi/)
+- **Clevo P770DM** — [EFI Download](https://github.com/ocboot/CLEVO-Laptop-Hackintosh-EFI/releases/download/latest/Clevo-P770DM-EFI.7z) · [Details](https://ocboot.com/clevo-p770dm-hackintosh-efi/)
+- **Clevo U953** — [EFI Download](https://github.com/ocboot/CLEVO-Laptop-Hackintosh-EFI/releases/download/latest/Clevo-U953-EFI.7z) · [Details](https://ocboot.com/clevo-u953-hackintosh-efi/)
 
 ## Installation Guide
 
